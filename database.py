@@ -128,3 +128,16 @@ def reject_request(db_file, number):
 def all_orders(db_file):
     """Return every order, for main.py to show."""
     return query_all(db_file, "SELECT * FROM orders ORDER BY order_id")
+
+
+def status_report(db_file):
+    """Return how many orders have each status."""
+    sql = (
+        "SELECT status, COUNT(*) AS orders FROM orders GROUP BY status ORDER BY status"
+    )
+    return query_all(db_file, sql)
+
+
+def restock(db_file, name, stock):
+    """Set how many of one product are in stock."""
+    change(db_file, "UPDATE products SET stock = ? WHERE name = ?", (stock, name))
