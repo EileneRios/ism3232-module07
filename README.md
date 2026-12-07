@@ -1,6 +1,6 @@
 # Strand Studio Support Agent
 
-[![Demo video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Demo video](https://img.youtube.com/vi/6w4OFEyEEQw/0.jpg)](https://www.youtube.com/watch?v=6w4OFEyEEQw)
 
 ## What it does
 
